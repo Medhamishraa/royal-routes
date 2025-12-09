@@ -1,0 +1,279 @@
+.train-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    margin: auto;
+    z-index: 0;
+    width: 80%;
+    border-radius: 10px;
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fdfdfd;
+  }
+  
+  .train-headers {
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .trip-type {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .trip-type input {
+    margin-right: 10px;
+    accent-color: #c85103;
+  }
+  
+  .description {
+    font-size: 1rem;
+    color: #666;
+  }
+  
+  .user-fillups {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    z-index: 100;
+  }
+  
+  .train-input-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: center;
+    box-sizing: border-box;
+  }
+  
+  .train-input-row .dropdown {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    box-sizing: border-box;
+  }
+  
+  .train-input-row .dropdown label {
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+  
+  .train-input-row .dropdown select,
+  .train-input-row .dropdown input[type="date"] {
+    padding: 8px 12px;
+    border-radius: 5px;
+    height: 60px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+  
+  .input-box {
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    padding: 8px 12px;
+    height: 60px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+  }
+  
+  .input-box:hover {
+    background-color: #f0f8ff;
+  }
+  
+  .input-box select,
+  .date-picker-input {
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    flex: 1;
+    background-color: transparent;
+  }
+  
+  .dropdown-icon {
+    margin-left: 0.5rem;
+    color: #0056b3;
+  }
+  
+  .swap-button {
+    padding: 0.5rem;
+    cursor: pointer;
+    color: #0056b3;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    margin-top: 1.5rem;
+  }
+  
+  .swap-button:hover {
+    background-color: #f0f8ff;
+  }
+  
+  .trainform-options-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+    height: 60px;
+    margin-bottom: 2rem;
+  }
+  
+  /* Travellers Dropdown */
+  .travellers-dropdown {
+    flex: 1;
+    min-width: 300px;
+    z-index: 100;
+    position: relative;
+  }
+  
+  .travellers-dropdown label {
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+  
+  .traveller-options {
+    position: relative;
+    z-index: 100;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    animation: fadeSlide 0.3s ease-in-out;
+    margin-top: 0.5rem;
+  }
+  
+  @keyframes fadeSlide {
+    0% {
+      opacity: 0;
+      transform: translateY(-10%);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .count-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+  }
+  
+  .count-row label {
+    font-size: 0.9rem;
+  }
+  
+  .count-row input {
+    width: 50px;
+    padding: 0.3rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .class-options {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .class-option {
+    padding: 0.5rem 1rem;
+    background-color: #f3f3f3;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+  }
+  
+  .class-option:hover {
+    background-color: #cceeff;
+  }
+  
+  .class-option.selected {
+    background-color: #c85103;
+    color: white;
+  }
+  
+  .search-btn {
+    margin-top: 1rem;
+    padding: 0.5rem 1.2rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .search-btn:hover {
+    background-color: #c85103;
+  }
+  
+  /* Extra Savings Section */
+  .extra-savings-section {
+    flex: 1;
+    max-width: 48%;
+    margin-left: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .section-label {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    display: block;
+    color: #0570B0;
+  }
+  
+  .savings-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  
+  .savings-option {
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+  }
+  
+  .savings-option input[type="radio"] {
+    margin-right: 8px;
+    accent-color: #c85103;
+  }
+  
+  .train-animation-wrapper {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 20px;
+    position: relative;
+    height: 150px;
+  }
+  
+  .train-animation {
+    position: absolute;
+    bottom: 0;
+    left: 100%;
+    height: 150px;
+    animation: train-move 8s linear infinite;
+  }
+  
+  @keyframes train-move {
+    0% {
+      left: 100%;
+    }
+    100% {
+      left: -200px;
+    }
+  }
+  

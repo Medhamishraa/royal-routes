@@ -1,0 +1,128 @@
+*{
+    z-index: 100;
+}
+
+.about-container {
+    font-family: 'Segoe UI', sans-serif;
+    height: 600px;
+  }
+  
+  .top-section {
+    display: flex;
+    flex-wrap: wrap;
+    /* height: 400px; */
+  }
+  
+  .top-left {
+    background-color: #ecc30b;
+    flex: 1;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #000;
+    height: 300px;
+  }
+  
+  .top-left h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .top-left p {
+    font-size: 1.2rem;
+  }
+  
+  .top-right {
+    flex: 1;
+    background-color: #fcbac5;
+    overflow: hidden;
+    height: 300px;
+  }
+  
+  .hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* height: 400px; */
+  }
+  
+  .middle-section {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white;
+    color: #333;
+    width: 100%;
+    height: 300px;
+    /* padding: 3rem 0; */
+  }
+  
+  .side-label {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 2.2rem;
+    background-color: #d56062;;
+    padding: 7rem;
+    text-align: center;
+    font-weight: bold;
+    color: #000;
+  }
+  
+  .text-content {
+    flex: 1;
+    padding: 2rem 3rem;
+    max-width: 800px;
+  }
+  
+  .text-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+  .middle-right{
+    height: 300px;
+    width: 400px;
+    background-color: #f09d2a;
+  }
+  .bottom-section {
+    display: flex;
+    flex-wrap: wrap;
+    /* height: 400px; */
+  }
+  
+  .bottom-left {
+    flex: 1;
+    background-color: #fff;
+    overflow: hidden;
+    height: 400px;
+  }
+  
+  .bottom-right {
+    flex: 1;
+    background-color: #84bcda;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    height: 400px;
+  }
+
+  .founder-header {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: black;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+  }
+
+  .founder-content{
+    text-align: center;
+    font-size: 1rem;
+    color: #333;
+  }
+  

@@ -1,0 +1,221 @@
+.events-header {
+    display: flex;
+    flex-direction: column;
+    flex : 1;
+    margin: auto;
+  }
+
+.events-heading{
+    text-align: center;
+    margin: 20px 0 20px 0;
+  }
+
+.eventform{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 10px;;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  margin: 20px auto;
+}
+
+.eventform-row{
+  display: flex;
+  /* flex : 1; */
+  gap: 10px;
+  justify-content: center;
+  width: 100%;
+}
+
+.theme-selection {
+  margin-top: 30px;
+  justify-content: center;
+  text-align: center;
+}
+
+.theme-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.theme-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f1f1f1;
+  /* padding: 6px 12px; */
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.child-friendly-toggle {
+  margin:  0 25px 0 25px;
+  display: flex; 
+  flex-direction: column;
+}
+
+.toggle-buttons {
+  display: flex;
+  gap: 10px;
+  height: 40px;
+  margin: 10px 0 10px 0;
+}
+
+.toggle-buttons button {
+  padding: 8px 18px;
+  border: none;
+  background-color: #ddd;
+  color: #333;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.toggle-buttons button.selected {
+  background-color: #F37748;
+  color: white;
+}
+
+.theme-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.theme-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  /* background: #ffe7e0; Light coral background */
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  color: #333;
+  font-weight: 500;
+  border: 2px solid transparent;
+}
+
+.theme-checkbox:hover {
+  background: #ffccbc;
+}
+
+.theme-checkbox input[type="checkbox"] {
+  accent-color: #ff6b6b; /* Coral checkbox tick color */
+  width: 16px;
+  height: 16px;
+}
+
+/* Activity Carousel */
+.activity-carousel {
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+
+  }
+  
+  .activity-carousel h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+  }
+  
+  .carousel-container {
+  /* overflow: hidden; */
+  position: relative;
+  width: 80% !important;
+  /* max-width: 1300px; */
+  margin: auto;
+  }
+  
+  .carousel-track {
+  display: flex;
+  gap: 20px;
+  width: fit-content;
+  animation: scroll 30s linear infinite;
+  }
+  
+  .carousel-card {
+  min-width: 280px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  background-color: none;
+  transition: transform 0.3s ease;
+  }
+  
+  .carousel-card:hover {
+  transform: scale(1.05);
+  }
+  
+  .carousel-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  }
+  
+  .carousel-label {
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  z-index: 500;
+  color: #444;
+  background-color: #f8f8f8;
+  text-align: center;
+  }
+  
+  /* Animation */
+  @keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+  .carousel-card {
+  min-width: 220px;
+  }
+  
+  .carousel-card img {
+  height: 140px;
+  }
+  
+  .activity-carousel h2 {
+  font-size: 1.4rem;
+  }
+  }
+  .eventform-submit-container {
+    margin: auto;
+  }
+  .eventform-submit {
+    padding: 12px 24px;
+    font-size: 1rem;
+    width: 300px;
+    font-weight: 600;
+    background-color: #f37748; /* Main color */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 1.5rem;
+  }
+  
+  .search-btn:hover {
+    background-color: #f5936a; /* Slightly lighter */
+    transform: translateY(-2px);
+  }
+  
+  
+  
+  

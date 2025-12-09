@@ -1,0 +1,128 @@
+/* CarForm.css */
+
+.carform-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    margin: auto;
+    z-index: 0;
+    width: 80%;
+    border-radius: 10px;
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fdfdfd;
+  }
+  
+  .carform-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: #0056b3;
+  }
+  
+  .carform-input-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .carform-dropdown {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .carform-dropdown label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+  
+  .carform-input-box {
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    padding: 8px 12px;
+    height: 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: relative;
+    transition: all 0.3s ease;
+  }
+  
+  .carform-input-box:hover {
+    background-color: #f0f8ff;
+  }
+  
+  .carform-input-box select,
+  .carform-input-box input {
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    flex: 1;
+    background-color: transparent;
+  }
+  
+  .dropdown-icon {
+    margin-left: 0.5rem;
+    color: #0056b3;
+  }
+  
+  .carform-search-button-container {
+    margin-top: 1rem;
+  }
+  
+  .carform-search-btn {
+    padding: 0.5rem 1.5rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .carform-search-btn:hover {
+    background-color: #c85103;
+  }
+  
+  .car-carousel {
+    margin-top: 40px;
+    padding: 30px 0;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+  }
+  
+  .car-carousel-image {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+  }
+  
+  .car-carousel-image:hover {
+    transform: scale(1.05);
+  }
+  
+  .swiper-pagination {
+    bottom: 10px !important;
+    text-align: center;
+  }
+  
+  .car-carousel .swiper-pagination-bullets {
+    position: relative;
+    margin-top: 20px;
+  }
+  
+  /* New fields styling */
+  .carform-dropdown.days,
+  .carform-dropdown.license {
+    flex: 1;
+    min-width: 200px;
+  }
+  

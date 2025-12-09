@@ -1,0 +1,57 @@
+[
+    {
+      "img": "/assets/restaurant1.jpeg",
+      "title": "The London Spoon",
+      "category": "Modern British",
+      "rating": 3.9,
+      "price": 700,
+      "status": "Open Now",
+      "location": "Camden Town"
+    },
+    {
+      "img": "/assets/restaurant2.jpeg",
+      "title": "Sketch",
+      "category": "French Contemporary",
+      "rating": 4.8,
+      "price": 2000,
+      "status": "Open Now",
+      "location": "Mayfair"
+    },
+    {
+      "img": "/assets/restaurant3.jpeg",
+      "title": "Flat Iron",
+      "category": "Steakhouse",
+      "rating": 4,
+      "price": 900,
+      "status": "Closed",
+      "location": "Soho"
+    },
+    {
+      "img": "/assets/restaurant4.jpeg",
+      "title": "Padella",
+      "category": "Italian",
+      "rating": 4.2,
+      "price": 1000,
+      "status": "Open Now",
+      "location": "Borough Market"
+    },
+    {
+      "img": "/assets/restaurant5.jpeg",
+      "title": "Ottolenghi",
+      "category": "Middle Eastern",
+      "rating": 4.4,
+      "price": 1500,
+      "status": "Open Now",
+      "location": "Islington"
+    },
+    {
+      "img": "/assets/restaurant6.jpeg",
+      "title": "Burger & Lobster",
+      "category": "Surf & Turf",
+      "rating": 4,
+      "price": 1300,
+      "status": "Closed",
+      "location": "Soho"
+    }
+  ]
+  

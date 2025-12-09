@@ -1,0 +1,39 @@
+[
+    {
+      "name": "Lisa Shimmer",
+      "role": "Chief Executive Officer",
+      "description": "Lisa is a forward thinker in travel innovation and sustainable experiences. As Director, she promotes cultural exploration with empathy.",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    {
+      "name": "Helen Taylor",
+      "role": "Chief Financial Officer",
+      "description": "Helen focuses on partnerships and itinerary coordination across continents. She ensures logistics run flawlessly for our clients.",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    {
+      "name": "Madeline Hunter",
+      "role": "Managing Director",
+      "description": "Madeline handles travel programs end-to-end. She specializes in unique destination curation and luxury travel design.",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    {
+      "name": "Rebecca Bell",
+      "role": "Technical Director",
+      "description": "Rebecca leads our customer experience team. With a background in tourism and hospitality, she ensures your journey is memorable.",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    {
+      "name": "Elizabeth Smith",
+      "role": "Policy Specialist",
+      "description": "Elizabeth builds our ethical travel frameworks, focusing on responsible tourism and local community upliftment.",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    {
+      "name": "Ann Meyers",
+      "role": "Region Coordinator",
+      "description": "Ann manages our partnerships in Europe and Asia, ensuring seamless coordination and personalized care for travelers.",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    }
+  ]
+  

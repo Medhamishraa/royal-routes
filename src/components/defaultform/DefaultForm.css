@@ -1,0 +1,64 @@
+/* DefaultForm.css */
+
+.defaultform-container {
+    width: 80%;
+    min-height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    border-radius: 10px;
+    padding: 2rem;
+    gap: 20px;
+    text-align: center;
+    margin: auto;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a18cd1, #fbc2eb);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .defaultform-emoji {
+    font-size: 5rem;
+    /* margin-bottom: 1rem; */
+    animation: bounce 1.2s infinite;
+    color: crimson;
+  }
+  
+  .defaultform-message {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    font-weight: 900;
+    z-index: 1;
+  }
+  
+  /* Bouncing animation */
+  @keyframes bounce {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    30% {
+      transform: translateY(-10px);
+    }
+    60% {
+      transform: translateY(5px);
+    }
+  }
+  
+  /* Background animation */
+  @keyframes gradientMove {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  

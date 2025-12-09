@@ -1,0 +1,219 @@
+* {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    opacity: 1;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 65px;
+    width: 100%;
+    padding: 10px 20px; 
+    /* Glassmorphism core styles */
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);    
+    -webkit-backdrop-filter: blur(10px);  /* for Safari support */ 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* optional subtle shadow */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* optional soft border */  
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+  }
+  
+
+  .img {
+    height: 60px;
+    width: auto;
+    color: #c85103;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-center {
+    display: flex;
+    justify-content: flex-start;
+    gap: 40px;
+  }
+  
+  .nav-link {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    color: whitesmoke !important;
+    font-size: 0.85rem;
+    text-decoration: none;
+    justify-content: center;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  
+  .nav-link:hover {
+    color: #fff5f5;
+    transform: scale(1.1);
+  }
+  
+  .nav-icons {
+    font-size: 1.8rem;
+    margin-bottom: 4px;
+  }
+  
+  .navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  /* .search-box {
+    display: flex;
+    align-items: center;
+    border: 2px solid #c85103;
+    border-radius: 30px;
+    padding: 0.3rem 0.8rem;
+    background-color: transparent;
+    color: #c85103;
+  }
+  
+  .search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    padding: 5px;
+    width: 150px;
+  }
+  
+  .search-box input::placeholder {
+    color: #c85103;
+  } */
+  
+  .logout-btn {
+    padding: 0.5rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    background-color: #d56062;
+    color: #f3f3f3;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+  }
+  
+  .logout-btn:hover {
+    background-color: #ecc30b;
+    color: whitesmoke;
+  }
+  
+  .search-container {
+    position: relative;
+    width: 45px;
+    height: 45px;
+    transition: width 0.4s ease;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  
+  /* Expand on hover or when input is focused */
+  .search-container:hover,
+  .search-input:focus {
+    width: 300px;
+  }
+  
+  /* INPUT (hidden initially, expands smoothly) */
+  .search-input {
+    position: absolute;
+    right: 0;
+    padding: 10px 20px 10px 45px;
+    width: 100%;
+    border: 2px solid #c85103;
+    border-radius: 30px;
+    outline: none;
+    background-color: white;
+    color: #d56062;
+    opacity: 0;
+    pointer-events: none;
+    transition: steps(3) 2s ease, width 0.4s ease;
+    z-index: 1;
+  }
+  
+  /* Show only when focused or on hover */
+  .search-container:hover .search-input,
+  .search-input:focus {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  
+  /* Hide placeholder unless focused */
+  .search-input:placeholder-shown {
+    color: transparent;
+  }
+  
+  .search-input:focus::placeholder {
+    color: #c85103;
+  }
+  
+  /* SEARCH ICON WRAPPER (rotating border around icon) */
+  .search-icon-wrapper {
+    position: relative;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+  }
+  
+  /* ICON stays static */
+  .search-icon {
+    color: #d56062;
+    font-size: 1.5rem;
+    z-index: 3;
+    font-weight: 800;
+  }
+  
+  /* BORDER spins independently */
+  .rotating-border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid transparent;
+    border-top-color: #d56062;
+    border-radius: 50%;
+    animation: spin 1.2s linear infinite;
+    z-index: 1;
+  }
+  
+  /* Spinner Animation */
+  @keyframes spin {
+    0% {
+      transform: rotate(0deg);
+    }
+  
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  
+  /* Fix for Navbar React Icons */
+.navbar-icon {
+  font-size: 1.8rem;
+  color: whitesmoke;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.navbar-icon:hover {
+  color: #ecc30b;
+  transform: scale(1.2);
+}

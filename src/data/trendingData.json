@@ -1,0 +1,129 @@
+[
+    {
+      "id": 1,
+      "title": "Santorini",
+      "country": "Greece",
+      "image": "/assets/santorini.jpeg",
+      "description": "A stunning island in the Aegean Sea known for its whitewashed buildings, blue-domed churches, and sunsets over the caldera.",
+      "history": "Santorini was shaped by a massive volcanic eruption in the 16th century BC, which created its distinctive caldera. It has been inhabited since ancient times.",
+      "currency": "Euro (EUR)",
+      "hotels": ["Canaves Oia Suites", "Katikies Hotel", "Mystique", "Grace Hotel", "Santorini Secret Suites"],
+      "touristSpots": ["Oia Village", "Red Beach", "Akrotiri Archaeological Site", "Fira", "Santo Winery"],
+      "tips": [
+        "Carry sunscreen and a hat",
+        "Book accommodations early",
+        "Use buses or rent ATVs",
+        "Sunset in Oia is crowded—arrive early",
+        "Try local wine and seafood"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Kyoto",
+      "country": "Japan",
+      "image": "/assets/kyoto.jpeg",
+      "description": "Historic Japanese city known for its temples, tea ceremonies, cherry blossoms, and traditional wooden houses.",
+      "history": "Kyoto served as Japan’s imperial capital for over a thousand years and retains much of its cultural heritage.",
+      "currency": "Japanese Yen (JPY)",
+      "hotels": ["The Ritz-Carlton Kyoto", "Kyoto Granbell Hotel", "Hotel The Celestine", "Hyatt Regency", "Gion Hatanaka"],
+      "touristSpots": ["Fushimi Inari Shrine", "Kinkaku-ji (Golden Pavilion)", "Arashiyama Bamboo Grove", "Nijo Castle", "Gion District"],
+      "tips": [
+        "Use public transport with prepaid IC card",
+        "Wear respectful clothing at temples",
+        "Cherry blossom season is very crowded",
+        "Try matcha and traditional sweets",
+        "Be quiet and respectful in shrines"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Banff",
+      "country": "Canada",
+      "image": "/assets/banff.jpg",
+      "description": "A mountain town inside Banff National Park, known for its turquoise lakes, hot springs, and ski resorts.",
+      "history": "Banff was established in 1885 as Canada's first national park to preserve the hot springs and surrounding natural beauty.",
+      "currency": "Canadian Dollar (CAD)",
+      "hotels": ["Fairmont Banff Springs", "Moose Hotel & Suites", "Rimrock Resort Hotel", "Banff Aspen Lodge", "Mount Royal Hotel"],
+      "touristSpots": ["Lake Louise", "Moraine Lake", "Sulphur Mountain", "Bow Falls", "Banff Gondola"],
+      "tips": [
+        "Dress in layers (weather changes quickly)",
+        "Reserve popular lakes early (shuttle or parking)",
+        "Watch for wildlife on trails",
+        "Explore nearby Yoho National Park",
+        "Stay hydrated at high altitudes"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Amalfi Coast",
+      "country": "Italy",
+      "image": "/assets/amalfi.jpg",
+      "description": "A dramatic coastal stretch in southern Italy famous for its colorful villages, scenic drives, and lemon groves.",
+      "history": "Once a maritime superpower, the Amalfi Coast now attracts visitors for its beauty and charm dating back to Roman times.",
+      "currency": "Euro (EUR)",
+      "hotels": ["Le Sirenuse", "Hotel Santa Caterina", "Monastero Santa Rosa", "Hotel Marincanto", "Villa Treville"],
+      "touristSpots": ["Positano", "Amalfi Cathedral", "Ravello", "Path of the Gods", "Fiordo di Furore"],
+      "tips": [
+        "Roads are narrow—consider ferries",
+        "Try limoncello and seafood pasta",
+        "Wear comfortable shoes for walking",
+        "Visit shoulder seasons (May, September)",
+        "Book hotels and restaurants in advance"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Bali",
+      "country": "Indonesia",
+      "image": "/assets/bali.jpeg",
+      "description": "A tropical island paradise with stunning beaches, lush rice terraces, ancient temples, and vibrant culture.",
+      "history": "Bali has a long history rooted in Hindu traditions and is known for its unique rituals, art, and architecture.",
+      "currency": "Indonesian Rupiah (IDR)",
+      "hotels": ["Four Seasons Bali", "The Legian", "Ayana Resort", "Alila Villas Uluwatu", "Capella Ubud"],
+      "touristSpots": ["Uluwatu Temple", "Tegallalang Rice Terraces", "Ubud Monkey Forest", "Mount Batur", "Seminyak Beach"],
+      "tips": [
+        "Respect local customs (especially in temples)",
+        "Avoid tap water—drink bottled",
+        "Beware of traffic congestion",
+        "Surf early in the day",
+        "Use scooters cautiously"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Masai Mara",
+      "country": "Kenya",
+      "image": "/assets/masai.jpg",
+      "description": "A world-renowned wildlife reserve in Kenya, famous for the Great Migration and Big Five safaris.",
+      "history": "Named after the Masai people and the Mara River, it became a reserve in 1961 and a prime safari destination.",
+      "currency": "Kenyan Shilling (KES)",
+      "hotels": ["Angama Mara", "Mara Serena Lodge", "Kichwa Tembo Camp", "Sanctuary Olonana", "Mara Explorer"],
+      "touristSpots": ["Mara River", "Olare Orok Conservancy", "Balloon Safari", "Leopard Gorge", "Rhino Ridge"],
+      "tips": [
+        "Visit July–October for the migration",
+        "Carry binoculars and camera gear",
+        "Book game drives with local guides",
+        "Dress in neutral colors",
+        "Respect wildlife distance"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Lakshwadeep",
+      "country": "India",
+      "image": "/assets/lakshwadeep.jpg",
+      "description": "A group of coral islands in the Arabian Sea with turquoise waters, coral reefs, and secluded beaches.",
+      "history": "Historically connected to trade routes, the islands are now known for their marine biodiversity and eco-tourism.",
+      "currency": "Indian Rupee (INR)",
+      "hotels": ["Bangaram Island Resort", "Kadmat Beach Resort", "Minicoy Island Beach Resort"],
+      "touristSpots": ["Agatti Island", "Bangaram Atoll", "Kavaratti Marine Aquarium", "Minicoy Lighthouse", "Kalpeni Island"],
+      "tips": [
+        "Entry permit is mandatory",
+        "Avoid plastic usage",
+        "Respect marine life and corals",
+        "Limited internet access—download essentials",
+        "Best time: October to March"
+      ]
+    }
+  ]
+  

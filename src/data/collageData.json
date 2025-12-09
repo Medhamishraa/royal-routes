@@ -1,0 +1,34 @@
+
+[
+    {
+      "src": "/assets/collage1.jpg",
+      "alt": "Image 1",
+      "className": "item-1"
+    },
+    {
+      "src": "/assets/collage2.jpg",
+      "alt": "Image 2",
+      "className": "item-2"
+    },
+    {
+      "src": "/assets/collage3.jpg",
+      "alt": "Image 3",
+      "className": "item-3"
+    },
+    {
+      "src": "/assets/collage4.jpg",
+      "alt": "Image 4",
+      "className": "item-4"
+    },
+    {
+      "src": "/assets/collage5.jpg",
+      "alt": "Image 5",
+      "className": "item-5"
+    },
+    {
+      "src": "/assets/collage6.jpg",
+      "alt": "Image 6",
+      "className": "item-6"
+    }
+  ]
+  

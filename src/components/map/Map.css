@@ -1,0 +1,56 @@
+.blinking-dot {
+    fill: #84BCDA;
+    stroke: #84BCDA;
+    stroke-width: 1px;
+    animation: blink 1s infinite;
+  }
+  
+  @keyframes blink {
+    0%, 100% {
+      opacity: 1;
+      r: 6;
+    }
+    50% {
+      opacity: 0.75;
+      r: 10;
+    }
+  }
+  .map-container {
+    height: 775px; /* Set desired visible height */
+    width: 100vw;
+    transform: translateX(-75px);
+    /* overflow: hidden; Hide anything outside container bounds */
+    position: relative;
+    margin-bottom: 50px;
+  }
+  
+  .world-map {
+    width: 100%;
+    height: auto; /* or 100% if you want it to scale */
+    display: block;
+  }
+  
+  /* .world-map {
+    width: 100vw;
+    height: 100vh;
+    transform: translateX(-75px);
+    transform: translateX(-50px);
+    align-self: center;
+  }
+   */
+
+   .tooltip {
+    position: absolute;
+    pointer-events: none;
+    cursor: pointer;
+    background: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    color: #333;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 1000;
+  }
+  

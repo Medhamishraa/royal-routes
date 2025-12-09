@@ -1,0 +1,45 @@
+[
+    {
+      "name": "Maria Smantha",
+      "role": "Web Developer",
+      "text": "Excellent service and smooth booking process.",
+      "image": "https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(1).webp"
+    },
+    {
+      "name": "Lisa Cudrow",
+      "role": "Graphic Designer",
+      "text": "Loved the custom travel experience!",
+      "image": "https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(2).webp"
+    },
+    {
+      "name": "John Smith",
+      "role": "Marketing Specialist",
+      "text": "Royal Routes made my vacation unforgettable.",
+      "image": "https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(9).webp"
+    },
+    {
+      "name": "Jane Doe",
+      "role": "Photographer",
+      "text": "The team was super helpful with every detail.",
+      "image": "https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(5).webp"
+    },
+    {
+      "name": "Mike Johnson",
+      "role": "Travel Blogger",
+      "text": "Highly recommended for all types of travelers.",
+      "image": "https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(4).webp"
+    },
+    {
+      "name": "Emma Wilson",
+      "role": "Designer",
+      "text": "Affordable, comfortable, and luxurious.",
+      "image": "https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(6).webp"
+    },
+    {
+      "name": "Robert Brown",
+      "role": "Chef",
+      "text": "Impressed with their punctuality and planning.",
+      "image": "https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(3).webp"
+    }
+  ]
+  
